@@ -1,0 +1,6 @@
+{
+  "name": "GAS HRM Portal",
+  "description": "Interactive HRM (Human Resource Management) builder, containing PRD, copyable Google Apps Script (GAS) Kode.gs and Index.html codes, and a fully functional live simulator connected to a simulated Google Sheets database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
